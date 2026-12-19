@@ -141,7 +141,7 @@ Pick ThinkFirst for a strict coding mentor that never hands over code. Pick lear
 **Claude Code:**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/red-pen ~/.claude/skills/red-pen
+git clone https://github.com/firkowski/red-pen ~/.claude/skills/red-pen
 ```
 
 Restart Claude Code and run `/skills` to check that it's listed. If you have similar skills installed (ThinkFirst, learn, Mentor Mode), turn them off while using this one, since they respond to the same requests.

@@ -6,6 +6,8 @@ I used to write things myself, paste them into an AI, read its list of mistakes 
 
 ## Why
 
+**The real product is the understanding, not the code.** In [*Programming as Theory Building* (1985)](https://pages.cs.wisc.edu/~remzi/Naur.pdf), Peter Naur argued that programming means building a theory in the developers' heads: how the program maps onto the problem, why each part is the way it is, and how it can change. The code is only a partial record of that theory. When the people who hold it are gone, the program is effectively dead, even if the code still runs. AI tools make it easy to produce code without ever building the theory. red-pen is meant to keep the theory with you.
+
 **Work you did yourself is work you understand.** In [Oertel et al. (2026)](https://arxiv.org/abs/2611.24216), developers worked through their own code about 20% faster and found about 11% more injected bugs in it than in code they'd produced with an LLM, even though the LLM got them through the tasks faster. People who leaned heavily on the chat and engaged little with the task understood the least.
 
 **How you use AI matters more than whether you use it.** In [Alakmeh et al. (ICPC 2026)](https://eprints.soton.ac.uk/510998/), developers who built their own mental model and plan before using AI understood the code almost as well as those who used no AI. Developers who let AI drive the thinking scored about half as well.
@@ -139,7 +141,7 @@ Pick ThinkFirst for a strict coding mentor that never hands over code. Pick lear
 **Claude Code:**
 
 ```bash
-git clone https://github.com/firkowski/red-pen ~/.claude/skills/red-pen
+git clone https://github.com/YOUR-USERNAME/red-pen ~/.claude/skills/red-pen
 ```
 
 Restart Claude Code and run `/skills` to check that it's listed. If you have similar skills installed (ThinkFirst, learn, Mentor Mode), turn them off while using this one, since they respond to the same requests.

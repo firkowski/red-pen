@@ -91,6 +91,13 @@ A proof outline with the hard step left for them:
 
 A proof sketch or solution strategy: does it work, where's the hard step, which lemmas they'll need, which cases need separate treatment.
 
+## Sources
+
+- Their course textbook or lecture notes first, if they've named them: same notation, same level.
+- Proof technique: Velleman, *How to Prove It*; Pólya, *How to Solve It*.
+- The standard text for the area at their level (for example Abbott, *Understanding Analysis*, for a first analysis course; Axler or Strang for linear algebra). Point to the theorem or section that covers the step they got wrong.
+- For a theorem they misapplied, point to where its hypotheses are stated.
+
 ## Fast mode
 
 Examples: typesetting in LaTeX, routine algebra they already understand, unit conversions, checking arithmetic. Give the result and say what you checked.

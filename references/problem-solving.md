@@ -78,6 +78,11 @@ The solution structure with the key step blank: setup and final check written ou
 
 The approach before they solve it: whether the method suits the problem, where the hard part is, what they'll need to check at the end.
 
+## Sources
+
+- Their course material first, then the field's standard intro text (Pólya for general problem solving; CLRS for algorithms and complexity).
+- In an unfamiliar field, point to primary sources (the statute, the clinical guideline, the regulator's page) and say plainly when you're not sure what the standard reference is.
+
 ## Fast mode
 
 Examples: checking arithmetic, formatting a solution, converting units, typesetting.

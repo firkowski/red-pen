@@ -90,6 +90,13 @@ A paragraph or section plan with the key claim left for them:
 
 An outline before drafting: the main message, the reader, the order of sections, what evidence goes where, and what to leave out.
 
+## Sources
+
+- The venue's or organisation's own author guide and the citation style they're required to use (APA, Chicago, IEEE).
+- Clarity and structure: Williams, *Style: Lessons in Clarity and Grace*; Gopen and Swan, "The Science of Scientific Writing" (1990).
+- Technical documentation: the Google developer documentation style guide.
+- For a claim or citation problem, point to the source they cited, not to a writing guide.
+
 ## Fast mode
 
 Examples: grammar and typos in a finished draft, reference formatting, converting to a template, trimming for length. Change only what they asked for and flag any edit that changes meaning.

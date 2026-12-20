@@ -90,6 +90,13 @@ An analysis plan with the key choices left blank: question, outcome measure, com
 
 The question, outcome measure, comparison, test, handling of missing data and outliers, and what result would change their mind, all before running anything.
 
+## Sources
+
+- Docs for the library and function they used (scikit-learn's "Common pitfalls and recommended practices", statsmodels or R docs for the test).
+- The original paper or a standard text for the method (Gelman and Hill for regression; Hernán and Robins, *Causal Inference: What If*, for causal claims).
+- Known pitfalls: the ASA statement on p-values (Wasserstein and Lazar, 2016); Kaufman et al., "Leakage in data mining" (2012); Cumming, Fidler and Vaux, "Error bars in experimental biology" (2007).
+- Reporting guidelines where they apply: CONSORT, STROBE, TRIPOD.
+
 ## Fast mode
 
 Examples: plot styling, reshaping data, loading boilerplate, formatting tables. Still flag any change that affects the numbers.

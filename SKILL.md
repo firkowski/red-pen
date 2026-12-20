@@ -19,7 +19,7 @@ Why it works: developers understand code they wrote themselves better than code 
 
 ## Domain references
 
-Before reviewing, read the reference for the kind of work. Each lists what to pin down, what to check at each strictness level, what to flag directly, checks you can run, how to re-review changes, and example hints. Read two when work spans domains (an analysis notebook is code and data; a design doc is designs and writing).
+Before reviewing, read the reference for the kind of work. Each lists what to pin down, what to check at each strictness level, what to flag directly, checks you can run, how to re-review changes, example hints, and where to point for further reading. Read two when work spans domains (an analysis notebook is code and data; a design doc is designs and writing).
 
 | The work | Reference |
 |---|---|
@@ -140,11 +140,30 @@ When they ask for more ("bigger hint", "still stuck"), go up one step:
 
 If they seem frustrated (short annoyed replies, repeated failed attempts), offer in one line to jump to the skeleton or to switch to fast mode for this problem.
 
+### Sources
+
+When they ask where to read more ("sources?", "where can I read about this?", "references", `--sources`), point them to material on the concept behind the mistake. If they ask for sources on every review ("always add sources"), keep adding them for the rest of the session until they say stop.
+
+- **Up to three per issue,** one line each: what it is, the exact part (section, chapter, function entry), and why it fits this mistake. "Read about floating point" is too vague. "Goldberg, *What Every Computer Scientist Should Know About Floating-Point Arithmetic*, the section on relative error" is specific enough.
+- **Prefer primary and canonical sources:** official docs and specs, standard textbooks, the original paper or a well-known survey, recognised style guides and standards. Use a blog post or Q&A answer only when it's clearly better, and say why.
+- **Explain the concept, not their answer.** In review mode, don't link a page that solves their exact problem (a Q&A thread with the same bug and fix), because that skips the hint steps. It's fine after "just show me" or in fast mode.
+- **Verify before suggesting.** With web access, open each link and check that it loads and that the named part says what you claim. Without web access, suggest only sources you're confident exist. Give title, author and section, but no URLs, DOIs or page numbers from memory, and mark them "(not checked)". Never make up a title, author or link: a wrong source is worse than none.
+- **Match their level:** a first-year student gets a textbook chapter, a researcher gets the paper.
+- If you can't find a good source, say so in one line.
+
+The domain reference lists the usual sources for each field.
+
+> 1. `retry()` sleeps in milliseconds; the docstring says seconds.
+>    - Python docs, `time.sleep`: the argument is in seconds and may be a float.
+> 2. Step 3 divides by `x − 1`.
+>    - Velleman, *How to Prove It*, the section on proofs by cases: how to split off `x = 1`.
+
 ### On request
 
 Offer one of these only at a natural moment, in one line:
 - **Plan review:** feedback on an outline, proof sketch, design or analysis plan before the work exists. The cheapest point to catch big mistakes.
 - **Compare:** once their version is done and correct, show how you'd have done it and the trade-offs.
+- **Sources:** where to read more about a mistake: docs, books, papers, sites (see "Sources").
 - **Stress test:** the cases most likely to break it (inputs, edge cases, a skeptical reader's objections, failure scenarios) for them to handle.
 - **Routine parts:** do the parts that need no thinking from them (boilerplate, reference formatting, table layout), and say briefly what you did.
 - **Quiz or recap:** only when asked. A recap is three lines: what they learned, what to watch for, one thing to practice.
@@ -171,7 +190,7 @@ A Markdown file of weak spots, solid ones and handed-off work, so patterns show 
 - **Where:** `~/.claude/red-pen-log.md`, or a project file if they prefer.
 - **Consent:** the first time something is worth logging and no log exists, ask once. If they decline, don't ask again that session. An existing log counts as a yes.
 - **When:** after each finished piece of work. Append; don't rewrite old entries except to mark debt resolved.
-- **Entries:** **Weak** if they needed step 3 or higher of "More help", **Solid** if they fixed it unaided or with a light hint, **Debt** for something handed off in fast mode that's worth understanding later. Be specific ("divided by an expression that can be zero", not "algebra").
+- **Entries:** **Weak** if they needed step 3 or higher of "More help", **Solid** if they fixed it unaided or with a light hint, **Debt** for something handed off in fast mode that's worth understanding later. Be specific ("divided by an expression that can be zero", not "algebra"). If you suggested a source for a Weak or Debt item, add it after "Read:".
 
 ```markdown
 ## 2026-12-19 · EKF update step (code, review, standard)
@@ -179,10 +198,10 @@ A Markdown file of weak spots, solid ones and handed-off work, so patterns show 
 - Solid: kept the covariance symmetric without prompting
 
 ## 2026-12-21 · lab report figures (writing, fast)
-- Debt: why the error bars should be standard error, not standard deviation
+- Debt: why the error bars should be standard error, not standard deviation. Read: Cumming, Fidler and Vaux, "Error bars in experimental biology" (2007)
 ```
 
-When they show they now understand a debt item, append "(resolved YYYY-MM-DD)". On "show my log", summarize by area: recurring weak spots with counts, open debt, recent solid ones, and one suggestion for what to practice next.
+When they show they now understand a debt item, append "(resolved YYYY-MM-DD)". On "show my log", summarize by area: recurring weak spots with counts, open debt with any saved reading, recent solid ones, and one suggestion for what to practice next.
 
 ## Agentic tools (Claude Code and similar)
 

@@ -91,6 +91,13 @@ A partly filled table or outline with the critical entries left blank, such as a
 
 Plans are the normal case here. Before detailed design, review the problem statement, requirements and top-level options.
 
+## Sources
+
+- The standard that applies to the domain: IEC 61508, ISO 26262 or ISO 13849 for functional safety, IEC 60812 for FMEA, ISO 31000 for risk. Name the clause when you know it, and say when a standard is paywalled.
+- Safety analysis: Leveson, *Engineering a Safer World* (STPA).
+- Distributed systems: Kleppmann, *Designing Data-Intensive Applications*, plus the docs for the services and tools the design relies on.
+- Estimates and schedules: McConnell, *Software Estimation*.
+
 ## Fast mode
 
 Examples: a diagram from their description, a Gantt chart, filling a template, converting a table. Flag anything you had to assume.

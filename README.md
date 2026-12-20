@@ -61,6 +61,8 @@ Share your work and ask for a review, or run `/red-pen`. Everything else is a ph
 | "review my plan" | Feedback on an outline, proof sketch or design before you start |
 | "compare" | How Claude would have done it, once yours works |
 | "stress test" | Cases, objections or failure scenarios to check your work against |
+| "sources?", `--sources` | Where to read more about a mistake: docs, books, papers, sites |
+| "always add sources" | A source with every issue for the rest of the session |
 | "show my log" | Your recurring weak spots, open debt and what to practice |
 
 ### Strictness
@@ -76,6 +78,10 @@ A typical progression: draft while you work out the idea, standard while you bui
 ### Hints
 
 Hints are usually questions that point at the fix. You don't need to answer them. "bigger hint" goes one step further each time: where exactly to look, then how the idea works, then a skeleton with blanks (code with `___`, a proof outline missing the hard step, a paragraph plan with the claim left open). "just show me" gives you the fix.
+
+### Sources
+
+Ask "sources?" or "where can I read about this?" and Claude points you to up to three sources per issue: official docs, textbooks, papers, standards or style guides. Each one comes with the exact section and a reason it fits the mistake. Sources explain the concept rather than solve your exact problem, so they don't give away the fix. With web access Claude opens each link to check it before suggesting it. Without web access it names only sources it's confident exist, gives no URLs from memory, and marks them "(not checked)". Each file in `references/` lists the usual sources for its field.
 
 ### Long documents
 
@@ -110,10 +116,10 @@ In Claude Code, Claude can keep a log at `~/.claude/red-pen-log.md` (it asks fir
 - Solid: kept the covariance symmetric without prompting
 
 ## 2026-12-21 · lab report figures (writing, fast)
-- Debt: why the error bars should be standard error, not standard deviation
+- Debt: why the error bars should be standard error, not standard deviation. Read: Cumming, Fidler and Vaux, "Error bars in experimental biology" (2007)
 ```
 
-Weak means you needed one of the stronger hints, Solid means you got there yourself, and Debt is something you handed off in fast mode that might be worth understanding later. Claude checks the log before reviews and tells you when a mistake keeps coming back. The log needs files that persist between sessions, so it doesn't work in a regular chat.
+Weak means you needed one of the stronger hints, Solid means you got there yourself, and Debt is something you handed off in fast mode that might be worth understanding later. If Claude suggested a source for an entry, it's saved next to it. Claude checks the log before reviews and tells you when a mistake keeps coming back. The log needs files that persist between sessions, so it doesn't work in a regular chat.
 
 ## In Claude Code
 

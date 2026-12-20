@@ -86,6 +86,14 @@ def average(nums):
 
 Interfaces, data flow, state ownership, error-handling strategy and, for technical work, the formulation itself: model, cost, constraints, conventions, choice of solver or decomposition.
 
+## Sources
+
+- Official docs for the exact language, library and version they use (Python docs, cppreference, MDN, the library's API reference), then the language spec, man pages and RFCs.
+- Security: OWASP Cheat Sheets and the matching CWE entry.
+- Numerics: Goldberg, *What Every Computer Scientist Should Know About Floating-Point Arithmetic*; Higham, *Accuracy and Stability of Numerical Algorithms*; Golub and Van Loan, *Matrix Computations*.
+- Rotations and estimation: Solà, *Quaternion kinematics for the error-state Kalman filter*, for convention and Jacobian mistakes.
+- Avoid Q&A threads that contain their exact fix while you're in review mode.
+
 ## Fast mode
 
 Examples: a one-off plotting script, boilerplate, config, a test harness, a migration, an obscure dependency error. Edit files, run the result, give the root cause in one sentence for bugs. In review mode, point to file:line and add `REVIEW:` comments only when asked.
